@@ -1,3 +1,9 @@
+# Andrino
+
+This repository contains a legacy JavaScript launcher for an earlier version of Agar.io. For source attribution, a file overview, and compatibility details, see [the launcher notes](LEGACY.md).
+
+## Original launcher source
+
 // ==UserScript==
 // @name        Launcher
 // @namespace   AposLauncher
