@@ -1783,4 +1783,4 @@
 	    };
 	    h.onload = Sa
 	  }
-	}) (window, window.jQuery);
+	})
